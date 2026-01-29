@@ -1,0 +1,8 @@
+{
+  "name": "StoryForge AI",
+  "description": "A comprehensive storytelling suite powered by Gemini that transforms narratives between text, image, and audio formats with cinematic quality.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
